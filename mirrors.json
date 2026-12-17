@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T17:20:27+00:00",
+  "updated": "2026-12-17T13:17:50+00:00",
   "mirrors": [
     {
       "host": "freedium-mirror.cfd",
       "up": true,
-      "failCount": 0
+      "failCount": 1
     },
     {
       "host": "freedium.cfd",
